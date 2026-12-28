@@ -6,7 +6,7 @@ Curator Mode is a concept feature for Spotify collaborative playlists: an option
 
 > **Academic concept prototype.** Not affiliated with, endorsed by, or connected to Spotify. Track titles are used for demo realism only. Every audio preview is an original synthesized loop created for this project — no commercial recordings are included.
 
-**Live MVP:** [https://curator-mode.onrender.com](https://curator-mode.onrender.com) · **Repo:** [IshaanXII/curator-mode-mvp](https://github.com/IshaanXII/curator-mode-mvp)
+**Live MVP:** [https://curator-mode.onrender.com](https://curator-mode.onrender.com) · **Latest-build mirror:** [https://ishaanxii.github.io/curator-mode-mvp/](https://ishaanxii.github.io/curator-mode-mvp/) · **Repo:** [IshaanXII/curator-mode-mvp](https://github.com/IshaanXII/curator-mode-mvp)
 
 ![Curator Mode home screen](docs/screenshots/home.jpg)
 
@@ -64,6 +64,8 @@ This repository includes [`render.yaml`](render.yaml) as a Render Blueprint.
 4. Add the site; no environment variables are needed.
 
 The app uses `HashRouter`, so every deep link (for example `/#/playlist/flat-4?tab=queue`) works on a static host without rewrite rules.
+
+**Note on Render Blueprint sync:** If new commits do not appear automatically on the Render URL, open the Blueprint in Render → **Syncs** → **Manual sync** (or trigger a deploy on the `curator-mode` static site). The GitHub Pages mirror above is updated on every push to `main` via `npx gh-pages -d dist`.
 
 ## Project structure
 

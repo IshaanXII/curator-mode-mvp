@@ -1,0 +1,89 @@
+{
+  "target": "http://127.0.0.1:4173",
+  "tested_at": "2026-12-28",
+  "type": "Automated task-based functional QA on deployed MVP (not a human usability pilot)",
+  "tasks_total": 13,
+  "tasks_passed": 13,
+  "pass_rate": 1.0,
+  "console_or_page_errors": [],
+  "results": [
+    {
+      "task": "Home loads with owner digest (3 waiting in Flat 4)",
+      "pass": true,
+      "seconds": 0.02,
+      "detail": "3 songs are waiting in Flat 4"
+    },
+    {
+      "task": "Open Review suggestions → queue shows 3 pending songs",
+      "pass": true,
+      "seconds": 0.65,
+      "detail": "queue cards = 3"
+    },
+    {
+      "task": "Preview a pending song without adding it to the playlist",
+      "pass": true,
+      "seconds": 0.94,
+      "detail": "player bar visible; preview did not change queue"
+    },
+    {
+      "task": "Approve a suggestion → removed from queue, Undo toast shown",
+      "pass": true,
+      "seconds": 0.49,
+      "detail": "queue=2; undo toast shown"
+    },
+    {
+      "task": "Undo within 5 seconds restores the pending suggestion",
+      "pass": true,
+      "seconds": 0.55,
+      "detail": "queue restored to 3"
+    },
+    {
+      "task": "Switch to contributor profile → Your suggestions shows only own items",
+      "pass": true,
+      "seconds": 1.18,
+      "detail": "contributor suggestions = 3"
+    },
+    {
+      "task": "Contributor suggests a song → Sent status, enters pending",
+      "pass": true,
+      "seconds": 1.17,
+      "detail": "suggestion sent; appears pending for contributor"
+    },
+    {
+      "task": "Contributor withdraws a pending suggestion",
+      "pass": true,
+      "seconds": 0.49,
+      "detail": "status = Withdrawn"
+    },
+    {
+      "task": "Approve Dreams → contributor receives 'Added to Flat 4' notification",
+      "pass": true,
+      "seconds": 1.6,
+      "detail": "notification: Added to Flat 4 — Dreams"
+    },
+    {
+      "task": "Review additions turn-off flow (discard all) + re-enable",
+      "pass": true,
+      "seconds": 1.74,
+      "detail": "off → discard-all → on explainer → on"
+    },
+    {
+      "task": "Pilot feedback validates, saves, dashboard shows it, survives Reset demo",
+      "pass": true,
+      "seconds": 3.34,
+      "detail": "validation + save + dashboard + persists after reset"
+    },
+    {
+      "task": "Mobile home loads with no horizontal overflow",
+      "pass": true,
+      "seconds": 0.0,
+      "detail": "scrollWidth=390px at 390px viewport"
+    },
+    {
+      "task": "Mobile review queue: no overflow, Approve + Undo work",
+      "pass": true,
+      "seconds": 1.56,
+      "detail": "scrollWidth ok; approve + undo work on mobile"
+    }
+  ]
+}

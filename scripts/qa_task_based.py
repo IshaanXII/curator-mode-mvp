@@ -6,13 +6,14 @@ NOT a human usability pilot. Output: 02_MVP_App/qa_results.json
 from __future__ import annotations
 
 import json
+import os
 import time
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-LIVE = "https://curator-mode.onrender.com"
-OUT = Path(__file__).resolve().parents[1] / "qa_results.json"
+LIVE = os.environ.get("QA_URL", "https://curator-mode.onrender.com")
+OUT = Path(os.environ.get("QA_OUT", str(Path(__file__).resolve().parents[1] / "qa_results.json")))
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
 results = []
