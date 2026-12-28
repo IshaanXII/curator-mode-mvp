@@ -6,6 +6,8 @@ Curator Mode is a concept feature for Spotify collaborative playlists: an option
 
 > **Academic concept prototype.** Not affiliated with, endorsed by, or connected to Spotify. Track titles are used for demo realism only. Every audio preview is an original synthesized loop created for this project — no commercial recordings are included.
 
+**Live MVP:** [https://curator-mode.onrender.com](https://curator-mode.onrender.com) · **Repo:** [IshaanXII/curator-mode-mvp](https://github.com/IshaanXII/curator-mode-mvp)
+
 ![Curator Mode home screen](docs/screenshots/home.jpg)
 
 ## What works in this prototype

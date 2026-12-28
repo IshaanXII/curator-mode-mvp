@@ -334,7 +334,8 @@ function reducer(state, action) {
       return { ...state, feedback: [] };
     }
     case 'RESET_DEMO': {
-      return createInitialState();
+      // Keep pilot feedback collected on this device; reset only the demo state.
+      return { ...createInitialState(), feedback: state.feedback || [] };
     }
     default:
       return state;
